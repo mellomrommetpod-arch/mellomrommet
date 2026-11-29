@@ -69,15 +69,15 @@ collections:
                 - { name: hvem, label: "Hvem eller hva (person eller hendelse)", widget: string }
                 - { name: hvorfor, label: Hvorfor, widget: text, required: false }
         - name: aaretsSpiller
-          label: "Poeng til Årets spiller (denne runden: 3, 2 og 1 poeng)"
+          label: "Poeng til Årets spiller (fritt antall poeng, så mange spillere dere vil)"
           label_singular: spiller
           widget: list
           required: false
-          max: 3
-          summary: "{{fields.poeng}} p – {{fields.spiller}}"
+          summary: "{{fields.poeng}} p – {{fields.spiller}}{{fields.annet}}"
           fields:
             - name: spiller
-              label: Spiller
+              label: "Spiller (fra spillerstallen)"
+              required: false
               widget: relation
               collection: innhold
               file: site
@@ -85,7 +85,8 @@ collections:
               search_fields: ["spillerstall.*.navn"]
               display_fields: ["spillerstall.*.navn"]
               options_length: 60
-            - { name: poeng, label: Poeng, widget: select, options: [{ label: "3 poeng", value: 3 }, { label: "2 poeng", value: 2 }, { label: "1 poeng", value: 1 }] }
+            - { name: annet, label: "…eller noe annet (f.eks. «Været»)", widget: string, required: false, hint: "Brukes bare hvis feltet over er tomt." }
+            - { name: poeng, label: Poeng, widget: number, value_type: int, min: 1 }
         - name: analyse
           label: "Analyse (humor) – brukes når kategorien er Analyse"
           widget: object
