@@ -125,6 +125,7 @@ main > .wrap{display:flex;flex-direction:column;gap:64px}
 .artikkel .hovedbilde{border-radius:var(--rad);width:100%}
 .brodtekst{font-size:18px;line-height:1.7}
 .brodtekst a{color:var(--gul);text-decoration:underline}
+.brodtekst .seg-bilde{display:block;width:100%;max-width:640px;height:auto;border-radius:var(--rad);margin:6px auto}
 .kilde{border-left:3px solid var(--gul);padding:12px 16px;background:var(--surface);font-size:15px}
 
 /* Episodeliste */
