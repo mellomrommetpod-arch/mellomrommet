@@ -10,7 +10,15 @@
     const gc = document.createElement('script');
     gc.async = true; gc.src = 'https://gc.zgo.at/count.js';
     gc.setAttribute('data-goatcounter', 'https://mellomrommet.goatcounter.com/count');
+    // Saker telles først når tittelen er satt (se visSak), ellers registreres de som «Sak – Mellomrommet».
+    if (new URLSearchParams(location.search).get('s')) gc.setAttribute('data-goatcounter-settings', '{"no_onload": true}');
     document.head.appendChild(gc);
+  }
+
+  function telleSak(forsok) {
+    const gc = window.goatcounter;
+    if (gc && typeof gc.count === 'function') { try { gc.count(); } catch (e) {} return; }
+    if ((forsok || 0) < 20) setTimeout(() => telleSak((forsok || 0) + 1), 300);
   }
 
   const LOGO = '/images/logo.png';
@@ -79,6 +87,7 @@
     const inline = (t) => esc(t)
       .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
       .replace(/\*(.+?)\*/g, '<em>$1</em>')
+      .replace(/!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)/g, '<img class="seg-bilde" src="$2" alt="$1" loading="lazy">')
       .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
     return String(md || '').trim().split(/\n{2,}/).map((blokk) => {
       if (/^##\s/.test(blokk)) return '<h2>' + inline(blokk.replace(/^##\s/, '')) + '</h2>';
@@ -431,7 +440,7 @@
   function aaretsStilling(saker, aar) {
     const tab = {};
     saker.filter((s) => new Date(s.dato).getFullYear() === aar).forEach((s) => (s.aaretsSpiller || []).forEach((r) => {
-      const navn = String((r && r.spiller) || '').trim();
+      const navn = String((r && (r.spiller || r.annet)) || '').trim();
       const poeng = Number(r && r.poeng) || 0;
       if (!navn || !poeng) return;
       const t = tab[navn.toLowerCase()] || (tab[navn.toLowerCase()] = { navn, poeng: 0, ganger: 0 });
@@ -452,7 +461,7 @@
       vis.map((r) => '<tr' + (r.plass === 1 ? ' class="leder"' : '') + '><td>' + r.plass + '</td><td>' + esc(r.navn) + '</td><td class="tall">' + r.poeng + '</td></tr>').join('') +
       '</tbody></table>' +
       (maks && liste.length > maks ? '<a class="mer" href="' + SPALTE_URL + '#stilling">Hele stillingen →</a>' : '') +
-      '<p class="fotnote">Panelet deler ut 3, 2 og 1 poeng etter hver runde.</p></div>';
+      '<p class="fotnote">Panelet deler ut poeng etter hver runde – helt etter eget skjønn.</p></div>';
   }
 
   // ---------- Mellomrommet mener: de faste segmentene ----------
@@ -462,7 +471,7 @@
     { navn: 'Uenige om', tekst: 'Børge legger fram en påstand. De to andre velger side. Ingen trenger å bli enige.' },
     { navn: 'Analysen', tekst: 'Garantert uten taktikk. Vi finner de virkelige årsakene – målt mot ekte vær, sol og måne.' },
     { navn: 'Ukas kort', tekst: 'Rødt, gult eller grønt – og en og annen softis. Ris, ros og kjeft for det som skjedde i uka.' },
-    { navn: 'Årets spiller', tekst: 'Panelet deler ut 3, 2 og 1 poeng etter hver runde. Stillingen oppdateres løpende.' },
+    { navn: 'Årets spiller', tekst: 'Panelet deler ut poeng etter hver runde – helt etter eget skjønn. Stillingen oppdateres løpende.' },
   ];
   const utdrag = (md, n) => { const t = String(md || '').replace(/[*#_>\[\]]/g, '').replace(/\(https?:[^)]*\)/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n).replace(/\s\S*$/, '') + ' …' : t; };
   function spalteside(m, site, saker) {
@@ -604,6 +613,7 @@
       const m = $('#innhold .wrap');
       if (!s) { m.innerHTML = '<div class="artikkel"><h1>Fant ikke saken</h1><p><a class="knapp" href="/nyheter.html">Til alle saker</a></p></div>'; return; }
       document.title = s.tittel + ' – Mellomrommet';
+      telleSak();
       setTimeout(hentFakta, 0);
       m.innerHTML = '<article class="artikkel">' +
         '<span class="kat">' + katMerke(s.kategori) + ' · <span class="meta" style="color:inherit">' + datoTekst(s.dato) + '</span></span>' +
@@ -617,10 +627,12 @@
           '<section class="segment"><h2>' + esc(g.navn) + '</h2><div class="brodtekst">' + markdown(g.tekst) + '</div></section>').join('') +
         analyseBoks(s) +
         ukasKort(s.ukasKort) +
-        ((s.aaretsSpiller || []).some((r) => r && r.spiller && Number(r.poeng))
+        ((s.segmenter || []).some((g) => g && /^årets spiller$/i.test(String(g.navn || '').trim()))
+          ? '<p><a class="mer" href="' + SPALTE_URL + '#stilling">Se stillingen i Årets spiller →</a></p>'
+          : (s.aaretsSpiller || []).some((r) => r && (r.spiller || r.annet) && Number(r.poeng))
           ? '<section class="segment"><h2>Poeng til Årets spiller</h2><ul class="poengliste">' +
-            [...s.aaretsSpiller].filter((r) => r && r.spiller && Number(r.poeng)).sort((a, b) => b.poeng - a.poeng)
-              .map((r) => '<li><b>' + Number(r.poeng) + ' p</b> ' + esc(r.spiller) + '</li>').join('') +
+            [...s.aaretsSpiller].filter((r) => r && (r.spiller || r.annet) && Number(r.poeng)).sort((a, b) => b.poeng - a.poeng)
+              .map((r) => '<li><b>' + Number(r.poeng) + ' p</b> ' + esc(r.spiller || r.annet) + '</li>').join('') +
             '</ul><a class="mer" href="' + SPALTE_URL + '#stilling">Se stillingen →</a></section>'
           : '') +
         (s.kilde ? '<p class="kilde">Kilde: <a href="' + esc(s.kilde) + '" target="_blank" rel="noopener" style="color:var(--gul)">' + esc(s.kildenavn || s.kilde) + '</a></p>' : '') +
