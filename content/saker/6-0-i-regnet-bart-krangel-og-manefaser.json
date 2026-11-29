@@ -1,0 +1,80 @@
+{
+  "tittel": "6–0 i regnet, bart-krangel og månefaser",
+  "slug": "6-0-i-regnet-bart-krangel-og-manefaser",
+  "kategori": "Mellomrommet mener",
+  "dato": "2026-11-30T00:15:00+01:00",
+  "ingress": "Ketchupeffekten kom i høljregnet, Børge vil ha barten bort, og analysesjefen har sjekket månen.",
+  "bilde": "https://raw.githubusercontent.com/mellomrommetpod-arch/mellomrommet/main/images/opplastet/hovedbilde-6-0-i-regnet.jpg",
+  "brodtekst": "Det var den typen novemberkveld der Aspmyra minner om gamle dager: regn på tvers, folk som klemmer seg sammen under taket, og et Glimt som endelig fikk ballen til å renne inn. Seks ganger, for å være presis.\n\nMellomrommet var samlet igjen – én fra tribunen, én fra sofaen og én som fulgte med fra en solseng på Gran Canaria. Vi gikk gjennom kampen, sjekket hvem som bærer skammen etter forrige tips, og lot dommeransvarlig ta for seg en helt annen kamp enn vår egen.\n\nSå ble det uenighet. Børge kom med en påstand om noe mange Glimt-spillere bærer i ansiktet denne måneden, og panelet delte seg. Analysesjefen fant den virkelige årsaken til seieren, og den har ingenting med taktikk å gjøre.\n\nUkas røde kort havnet et sted ingen hadde ventet, og Årets spiller fikk en poengutdeling som kommer til å prege tabellen lenge.\n\nNeste stopp er Ålesund og en gammel helt i trenerbuksa. Tipsene våre står allerede på forsiden, og onsdag kommer Børge med en hyllest til Kjetil Rekdal som han neppe vil sette pris på.\n\nLes alt under. Nesten alltid på ball.",
+  "segmenter": [
+    {
+      "navn": "Kampen",
+      "tekst": "Det regnet så mye at nesten hele publikummet presset seg sammen under taket på Aspmyra, og det minnet om gamle dager. Midt i høljregnet kom ketchupeffekten Glimt har ventet på.\n\nJens Petter Hauge var på i alle løp, både offensivt og defensivt, og scoret etter pasning fra Ulrik Saltnes. Panelet er enig om at Saltnes gjør Hauge bedre: «De har spilt fotball sammen siden de lå i magen.»\n\nDet beste for Børge var at rulleringen var ekte. Unge Villads Nilsen fikk starte, og Magnus Bech Riisnæs var tilbake etter et langt avbrekk. Fredrik Sjøvold scoret igjen, men vet fortsatt ikke hvordan man feirer.\n\nEneste skår i gleden: spissene burde scoret i en 6–0-kamp."
+    },
+    {
+      "navn": "Gjengen tipper",
+      "tekst": "Fasiten ble 6–0. Ingen traff resultatet, men alle tre hadde riktig utfall, så det er 1 poeng hver.\n\nHans Fredrik (3–1) trodde ikke på forsvaret, Børge (4–3) trodde Haikin ville fyre opp Havet-tribunen, og Mads-Birger (4–0) var nærmest i målforskjell. Skammen deles likt."
+    },
+    {
+      "navn": "Dommerhjørnet",
+      "tekst": "Glimt-kampen ga Mads-Birger lite å jobbe med, og en usynlig dommer er en god dommer. Han tok derfor Fredrikstad–Aalesund (4–3) i stedet, der like situasjoner ble dømt ulikt.\n\n«Jeg blir ikke irritert når dommeren tar feil. Jeg blir irritert når det ikke er konsekvent.»\n\nPanelets løsning er heltidsdommere i Norge, og gjerne tidligere fotballspillere i fløyta. Ukas dommerbarometer står på 2."
+    },
+    {
+      "navn": "Uenige om",
+      "tekst": "Børges påstand: Glimt-guttene må slutte med november-barten.\n\n![Mads-Birger og barten](https://raw.githubusercontent.com/mellomrommetpod-arch/mellomrommet/main/images/opplastet/uenige-om-mads-birger.jpg)\n\nMads-Birger har selv mer bart enn hår, og forsvarer den. Hans Fredrik går over til Børges side: bart er for spesielt utvalgte. Saltnes får delvis godkjent, mens Helmersen ser ut som han er født i 1963 i Trøndelag.\n\nPanelet blir ikke enige, men er enige om at de ikke skal ta seg selv så høytidelig."
+    },
+    {
+      "navn": "Analysen",
+      "tekst": "Det var fullmåne i forrige uke, så månen er nå minkende, og floa sto akkurat da KFUM landet. Det forklarer alt.\n\nI tillegg er Kjetil Knutsen født i vektens tegn, og det forklarer rulleringen. Panelet garanterer de samme forholdene i Ålesund, bare motsatt vei."
+    },
+    {
+      "navn": "Årets spiller",
+      "tekst": "Panelet delte ut poeng etter eget hode denne runden:\n\n- **Kitolano – 1000 poeng.** Han scoret med venstre.\n- **Ole Didrik Blomberg – 654 poeng.** Hattrick. Tre mål er alltid banens beste.\n- **Villads Nilsen – 200 poeng.** Banens beste.\n- **Fredrik Sjøvold – 74 poeng.** Trøstepoeng, og to ekstra for en feiring han fortsatt ikke har lært seg.\n- **Ulrik Saltnes – 20 poeng.** For barten.\n- **Magnus Bech Riisnæs – 2 poeng.** For at han fikk spille.\n- **Været – 1 poeng.** Regn, ikke hagl og snø, i slutten av november i Bodø. Imponerende."
+    }
+  ],
+  "ukasKort": {
+    "bilde": "",
+    "kort": [
+      {
+        "farge": "rodt",
+        "hvem": "Hans Fredrik",
+        "hvorfor": "Trodde Vålerenga skulle få noe mot Viking – selv da det sto 2–0."
+      },
+      {
+        "farge": "gult",
+        "hvem": "Stolpen",
+        "hvorfor": "Stoppet Blomberg fra å score enda flere."
+      }
+    ]
+  },
+  "aaretsSpiller": [
+    {
+      "spiller": "Joshua Gaston Kitolano",
+      "poeng": 1000
+    },
+    {
+      "spiller": "Ole Didrik Blomberg",
+      "poeng": 654
+    },
+    {
+      "spiller": "Villads Nilsen",
+      "poeng": 200
+    },
+    {
+      "spiller": "Fredrik Sjøvold",
+      "poeng": 74
+    },
+    {
+      "spiller": "Ulrik Saltnes",
+      "poeng": 20
+    },
+    {
+      "spiller": "Magnus Riisnæs",
+      "poeng": 2
+    },
+    {
+      "poeng": 1,
+      "annet": "Været"
+    }
+  ]
+}
