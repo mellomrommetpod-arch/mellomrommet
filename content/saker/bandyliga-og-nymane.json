@@ -1,0 +1,82 @@
+{
+  "tittel": "Bandyliga og nymåne",
+  "slug": "bandyliga-og-nymane",
+  "kategori": "Mellomrommet mener",
+  "dato": "2026-12-06T23:50:00+01:00",
+  "ingress": "Mads-Birger var borte, gullet er ikke avgjort, og Børge mener Eliteserien har blitt en bandyliga. Analysesjefen har sjekket månen før Frankrike.",
+  "bilde": "https://raw.githubusercontent.com/mellomrommetpod-arch/mellomrommet/main/images/opplastet/bandyliga.jpg",
+  "brodtekst": "Denne uka var vi bare to i studio, så Børge og Hans Fredrik tok kampen, dommerhjørnet og månen på egen hånd.\n\nGullet avgjøres på målforskjell søndag, og Børge har regnet seg fram til at Eliteserien ikke lenger er fotball.",
+  "segmenter": [
+    {
+      "navn": "Kampen",
+      "tekst": "John Arne Riise startet hardt, og Petter Northug var både i dørken og ute av ringen et par ganger. Riise er sterkest, men utholdenheten sviktet, og til slutt slo Northug hardt nok til å vinne. Børge har ingen bredere analyse enn at han koste seg veldig, og han spør hvorfor man ikke skulle droppe andre omgang av Ålesund–Glimt for å se Riise få bank.\n\nSå til fotballen. Glimt vant 1–4 i Ålesund. Kitolano, Helmersen, Hauge og Berg scoret for oss, Reed for Aalesund.\n\nFørste omgang var PlayStation-fotball med null uttelling, og irritasjonen var stor. Ineffektiviteten vi har klaget over hele året, fikk endelig utløp. Kampens øyeblikk var Jens Petter Hauges pasning. Stopperen sklir og når den nesten, men bare nesten. Den var perfekt, som meierismør som har stått framme på benken.\n\nKitolano startet endelig og scoret for andre kamp på rad. Stupheadingen gikk derimot utenfor. Han er nå indreløper nummer to etter Patrick Berg. Hauges feiring, der han dro ut drakta foran Ålesund-benken etter VAR-situasjonen, var ren karakter."
+    },
+    {
+      "navn": "Gjengen tipper",
+      "tekst": "Fasiten ble 1–4. Børge tippet 3–6, Mads-Birger 1–5 og Hans Fredrik 1–3. Ingen traff resultatet, men alle hadde riktig utfall, så det blir ett poeng hver.\n\nBørge prøvde sist å få gjennom at antall mål skulle telle. Det ble avvist, for reglene ble bestemt forrige uke, ifølge Børge."
+    },
+    {
+      "navn": "Dommerhjørnet",
+      "tekst": "Mads-Birger glimret med sitt fravær, så dommerhjørnet ble tatt uten regelbok.\n\nÅlesund fikk et mål annullert etter holding på Bjørkan. Panelet mener VAR ble brukt slik det er ment: Holding over 25 meter er et klart frispark, selv om det skjer på motsatt banehalvdel. Det store problemet er tempoet. Eliteserien har blitt så rask at dommerne ikke henger med, og de lener seg på VAR. Løsningen er heltidsdommere og flere kameraer.\n\nUkas dommerbarometer står på 1, mest fordi avgjørelsene er så inkonsekvente."
+    },
+    {
+      "navn": "Uenige om",
+      "tekst": "Børges påstand: Eliteserien har blitt en bandyliga.\n\nI siste runde ble det scoret 42 mål på åtte kamper, et snitt på 5,25. Hele sesongen ligger på 3,31 mål per kamp. Børge hyller underholdningen, men spør hvor det har blitt av stopperne. Hans Fredrik minner om at Glimt bare har sluppet inn ett mål i de fire siste kampene i Europa, så noen kan fortsatt forsvare seg.\n\nKonklusjonen er at det er livsfarlig og veldig gøy. Du kan lede 4–0 og vite at det fort blir 4–3."
+    },
+    {
+      "navn": "Analysen",
+      "tekst": "Onsdag 9. desember spiller Glimt i Frankrike, og da er det nymåne. Månen begynner å vokse, men vi står fortsatt i Skyttens tegn. Det betyr lav energi, emosjonell uro og manglende oversikt, og det rammer begge lag. Panelet ser fram til flere forhastede beslutninger av typen Sjøvold-skudd fra 25 meter.\n\nTips Lens–Glimt: Hans Fredrik 1–3, Børge 0–4. Hans Fredrik og Børge hjelper Mads-Birger med å tippe rett: 0–2."
+    },
+    {
+      "navn": "Årets spiller",
+      "tekst": "- **Jens Petter Hauge – 688 poeng.** Den fineste pasningen panelet har sett på høydepunkter, pluss feiringen.\n- **Petter Northug – 323 poeng.** Han slo Ålesunds største sønn samme dag som Glimt slo Ålesund.\n- **Fredrik André Bjørkan – 13 poeng.** Han klarte å holde seg på beina.\n- **John Arne Riise – +10 kilo.**\n- **Kitolano – minus 298 poeng.** For kneskaden."
+    },
+    {
+      "navn": "Søndag: seriefinale på Aspmyra",
+      "tekst": "Glimt møter Sarpsborg 08 hjemme, og gullet avgjøres på målforskjell. Hans Fredrik er på Aspmyra med joggesko klare for banestorming. Børge ser Fotball Ekstra med 30 sekunders forsinkelse og VG Live ved siden av, så han rekker å forberede seg mentalt.\n\nTips: Hans Fredrik 3–1, Børge 5–2 (5–1 til pause). Hans Fredrik og Børge hjelper Mads-Birger med å tippe rett: 0–0."
+    }
+  ],
+  "ukasKort": {
+    "bilde": "",
+    "kort": [
+      {
+        "farge": "rodt",
+        "hvem": "VAR-sjefen",
+        "hvorfor": "Konkluderte etter gjennomgang av Fredrikstad–Ålesund at det ikke var frispark på keeperen, fordi han kom seg så fort på beina igjen."
+      },
+      {
+        "farge": "gult",
+        "hvem": "Tromsø-ledelsen",
+        "hvorfor": "Har ennå ikke gitt Ruben Yttergård Jensen ny kontrakt."
+      },
+      {
+        "farge": "gront",
+        "hvem": "Veton Berisha",
+        "hvorfor": "Nesten 35 år, skadet i to og et halvt år, og nå scorer han igjen. Det gir håp for oss alle."
+      },
+      {
+        "farge": "softis",
+        "hvem": "Kjetil Rekdal",
+        "hvorfor": "Klaget ikke på VAR. Han klaget på kompetansen."
+      }
+    ]
+  },
+  "aaretsSpiller": [
+    {
+      "spiller": "Jens Petter Hauge",
+      "poeng": 688
+    },
+    {
+      "annet": "Petter Northug",
+      "poeng": 323
+    },
+    {
+      "spiller": "Fredrik André Bjørkan",
+      "poeng": 13
+    },
+    {
+      "spiller": "Joshua Gaston Kitolano",
+      "poeng": -298
+    }
+  ]
+}
