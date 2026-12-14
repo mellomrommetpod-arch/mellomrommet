@@ -162,7 +162,7 @@
     }
   ],
   "tipping": {
-    "kamp": "Bodø/Glimt – Sarpsborg 08, søndag 13. desember (foreløpige tips)",
+    "kamp": "Bodø/Glimt – Sarpsborg 08, søndag 13. desember",
     "tips": [
       {
         "navn": "Børge",
@@ -180,7 +180,7 @@
         "grunn": "Fordi statistikken er på min side, og det er minusgrader."
       }
     ],
-    "fasit": "",
-    "kommentar": "Fasit fra Lens: 4–0 til Lens. Null poeng til alle. Skam deles likt."
+    "fasit": "1-0",
+    "kommentar": "Fasit: 1–0 og gull. Hans Fredrik og Børge får ett poeng hver for riktig utfall. Mads-Birger står igjen uten poeng."
   }
 }
